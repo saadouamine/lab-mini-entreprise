@@ -1,7 +1,3 @@
-# Lab mini-entreprise Windows + Linux
-Objectif : monter l'informatique d'une petite société fictive de 20 personnes.
-Matériel : PC 16 Go de RAM, VirtualBox.
-Contenu prévu : Active Directory, DNS, DHCP, GPO, partages par groupe, script PowerShell, sauvegarde et restauration.
 # Lab mini-entreprise : Active Directory + Linux + sauvegarde
 
 Petit lab d'infrastructure monté sous VirtualBox pour simuler le système d'information d'une mini-entreprise. Projet personnel réalisé pour apprendre et pratiquer l'administration systèmes (Windows Server, Debian, réseau, sauvegarde).
