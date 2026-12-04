@@ -40,4 +40,21 @@ Planification cron :
 - À venir : joindre un poste client Windows au domaine, copier les sauvegardes vers un second emplacement
 
 ## Captures
-Voir le dossier captures/.
+
+### Active Directory : OU et utilisateurs
+![OU Compta](captures/01-ad-compta.png)
+![OU IT](captures/02-ad-it.png)
+![OU RH](captures/03-ad-rh.png)
+
+### GPO et politique de mot de passe
+![GPO](captures/04-gpo.png)
+
+### Création des utilisateurs par script
+![Script AD](captures/05-script-ad.png)
+
+### Réseau : ping Debian vers le contrôleur de domaine
+![Ping](captures/06-ping.png)
+
+### Sauvegarde automatisée (cron) et test de restauration
+![Cron](captures/07-cron.png)
+![Restauration](captures/08-restauration.png)
