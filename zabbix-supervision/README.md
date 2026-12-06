@@ -23,7 +23,7 @@ Installer et déployer une solution de supervision complète (serveur, agent, ba
 Le serveur se supervise lui-même : CPU, mémoire, services, disponibilité. 128 éléments actifs collectés.
 
 ## Captures d'écran
-(à ajouter)
+![Tableau de bord Zabbix](../captures/zabbix-dashboard.png)
 
 ## Prochaines étapes
 - Superviser une deuxième machine
