@@ -43,11 +43,11 @@ cron
 
 ## Captures
 
-![OU Compta dans Active Directory](captures/01-ad-compta.png)
-![OU IT dans Active Directory](captures/02-ad-it.png)
-![OU RH dans Active Directory](captures/03-ad-rh.png)
-![Stratégie de groupe](captures/04-gpo.png)
-![Script de création des utilisateurs AD](captures/05-script-ad.png)
-![Test de connectivité entre les machines](captures/06-ping.png)
-![Planification de la sauvegarde avec cron](captures/07-cron.png)
-![Test de restauration](captures/08-restauration.png)
+![OU Compta dans Active Directory](Captures/01-ad-compta.png)
+![OU IT dans Active Directory](Captures/02-ad-it.png)
+![OU RH dans Active Directory](Captures/03-ad-rh.png)
+![Stratégie de groupe](Captures/04-gpo.png)
+![Script de création des utilisateurs AD](Captures/05-script-ad.png)
+![Test de connectivité entre les machines](Captures/06-ping.png)
+![Planification de la sauvegarde avec cron](Captures/07-cron.png)
+![Test de restauration](Captures/08-restauration.png)
